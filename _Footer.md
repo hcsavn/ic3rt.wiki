@@ -1,1 +1,1 @@
-**Credit: [CodeVN](https://codevn.vn/)** | **Copyright: [ic3rt](https://t.me/ic3rt)** 
+**credit: [CodeVN](https://codevn.vn/)** | **copyright: [ic3rt](https://t.me/ic3rt)** 
