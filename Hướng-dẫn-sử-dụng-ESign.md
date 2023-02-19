@@ -16,3 +16,6 @@ Lưu ý, bạn cần chuẩn bị trước:
 * Bấm file `.zip` vừa thêm và chọn `Giải nén`, tiếp theo mở thư mục vừa giải nén đến khi thấy file `.p12` và `.mobileprovision`.<br>
 [[https://user-images.githubusercontent.com/61853235/219921480-5d4e9b8d-129f-4a9a-89af-71d4d1fcbb6d.png|width=250px]]
 [[https://user-images.githubusercontent.com/61853235/219921847-11887003-7ba5-4ed0-a59e-95e2cb8174c1.png|width=250px]]
+* Bấm file `.p12` và chọn `Nhập chứng chỉ`, sau đó điền mật khẩu (nếu có) và bấm **OK**<br>
+[[https://user-images.githubusercontent.com/61853235/219922246-f1428755-36f0-4622-9e00-a56ff0943c3a.png|width=250px]]
+[[https://user-images.githubusercontent.com/61853235/219922244-ab21c3a8-7fe9-421b-abef-97ae16b5dd0d.png|width=250px]]
