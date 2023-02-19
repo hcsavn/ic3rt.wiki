@@ -1,1 +1,0 @@
-copywrite by ©[ic3rt](https://t.me/ic3rt)
