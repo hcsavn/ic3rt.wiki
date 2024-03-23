@@ -9,8 +9,6 @@ Lưu ý, bạn cần chuẩn bị trước:
 > * File chứng chỉ, bao gồm file `.p12` và `.mobileprovision` hoặc đối với **ESign** thì có thể sử dụng file `.esigncert`
 > * File **IPA** cần ký
 
-Mua chứng chỉ xịn: [***Bấm vào đây***](https://t.me/ic3rt/)
-
 ## Bước 1: Nhập chứng chỉ
 Mở `ESign` -> chọn tab `File` -> Bấm `dấu 3 chấm` ở góc phải -> chọn `Nhập` và chọn file `.zip` chứa chứng chỉ để thêm vào `ESign`.<br>
 <img src="https://user-images.githubusercontent.com/61853235/219921203-4468bb91-f83c-431b-a121-6a763d63d5ec.png" width=24%>
